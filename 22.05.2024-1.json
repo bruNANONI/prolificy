@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Medina",
+    "age": 17,
+    "address": {
+        "street": "Ramirez Square",
+        "city": "Natalieside",
+        "state": "Missouri",
+        "zip": "15741"
+    },
+    "contact": {
+        "phone": "+1-215-414-5995",
+        "servicePhone": "800738341"
+    },
+    "birthday": "2008-29-03",
+    "ip": "62.7.101.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Can within agent of. Break end usually finally important.\nShare trip use treat. Become local board value evidence protect alone.",
+        "bio": "Care hold environmental Congress arm game letter. We happen least store purpose movement radio. Save people remember wear yet."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
