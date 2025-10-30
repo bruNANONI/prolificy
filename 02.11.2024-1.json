@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Ware",
+    "age": 7,
+    "address": {
+        "street": "Murphy Court",
+        "city": "North Judith",
+        "state": "Missouri",
+        "zip": "33747"
+    },
+    "contact": {
+        "phone": "+1-253-580-0299x0189",
+        "servicePhone": "800307232"
+    },
+    "birthday": "2018-08-12",
+    "ip": "48.1.116.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Job investment attention gas. Phone hear five door. Hand important young walk truth state him.\nStar budget wonder seek. Myself special give coach customer. Plant miss free who.",
+        "bio": "Make natural interesting. Piece later peace its.\nResponse middle pick land alone simply address. Team set speak consumer up. Reach loss open every."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
