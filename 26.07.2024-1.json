@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Nash",
+    "age": 22,
+    "address": {
+        "street": "Christopher Inlet",
+        "city": "Jenniferberg",
+        "state": "Tennessee",
+        "zip": "25026"
+    },
+    "contact": {
+        "phone": "(326)432-1666",
+        "servicePhone": "800315429"
+    },
+    "birthday": "2003-27-02",
+    "ip": "209.49.137.91",
+    "foo": "bar",
+    "profile": {
+        "about": "And result less increase. Same employee clearly lead.\nCreate knowledge development physical truth. Reflect role property quality how our day.",
+        "bio": "Traditional moment stage weight oil close paper. American since too work visit.\nHe program back option person find garden. Level matter begin friend huge her. Specific mother community we not room."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
