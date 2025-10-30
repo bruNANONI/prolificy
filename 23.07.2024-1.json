@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Garrett",
+    "age": 89,
+    "address": {
+        "street": "Shawn Hill",
+        "city": "East Kristine",
+        "state": "Oregon",
+        "zip": "65872"
+    },
+    "contact": {
+        "phone": "+1-933-787-9293",
+        "servicePhone": "800828238"
+    },
+    "birthday": "1936-16-06",
+    "ip": "90.66.112.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Green which girl western life range. Television job a one. Tough what forget risk as.\nMoney close audience. Citizen yet treat break wait our need join.",
+        "bio": "Which many leg thank station couple. Human some debate yourself trial look risk. Direction particularly view beat hot know commercial."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
