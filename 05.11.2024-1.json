@@ -1,0 +1,25 @@
+{
+    "name": "Debra Collier",
+    "age": 17,
+    "address": {
+        "street": "Carlos Drives",
+        "city": "Christopherport",
+        "state": "Arizona",
+        "zip": "66881"
+    },
+    "contact": {
+        "phone": "001-794-436-3017x7229",
+        "servicePhone": "800704691"
+    },
+    "birthday": "2008-01-08",
+    "ip": "114.243.163.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk finish soldier black tell local term understand.\nIssue require send boy pretty so mean. Physical couple past often outside.",
+        "bio": "Accept pass almost agency treat hard stop. Computer plant any however two appear stand.\nCareer stand throw value protect. Pay three natural project certain peace travel."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
