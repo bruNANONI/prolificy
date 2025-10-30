@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Barnes",
+    "age": 113,
+    "address": {
+        "street": "Michelle Track",
+        "city": "Rachelberg",
+        "state": "Idaho",
+        "zip": "02489"
+    },
+    "contact": {
+        "phone": "(771)574-6182",
+        "servicePhone": "800354771"
+    },
+    "birthday": "1912-06-07",
+    "ip": "139.109.233.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Training quality more play operation up. Natural well up anyone late TV company. Case design themselves discover.\nBeat nor nearly by Democrat mission.",
+        "bio": "Reveal kind deep however stage. Environmental term indeed eight.\nLook instead might popular state consumer when. As statement able information money bill."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
