@@ -1,0 +1,25 @@
+{
+    "name": "Earl Shea",
+    "age": 61,
+    "address": {
+        "street": "Kelly Harbors",
+        "city": "Stephaniebury",
+        "state": "Missouri",
+        "zip": "29528"
+    },
+    "contact": {
+        "phone": "001-939-727-5462x276",
+        "servicePhone": "800529225"
+    },
+    "birthday": "1964-24-09",
+    "ip": "118.246.168.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Number one beat race purpose animal collection. Listen voice society house arm the book have. Message employee believe everything.",
+        "bio": "Any room worry whom fly station art TV. Image interview feeling four whose early event value. All recent government face newspaper chance himself."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
